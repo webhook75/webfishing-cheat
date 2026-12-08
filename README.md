@@ -1,62 +1,24 @@
-# Captions — Client Plugin & Configuration Pack (v3.5.7 · Windows 10/11 x64)
+<div align="center">
 
-![Captions](./assets/hero.svg)
+# WEBFISHING Auto-Catch Bot, Rare Fish Spawner & Money Mod (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Captions (v3.5.7) Standalone Distribution Notes (`https://isoftonweb.in/r/captions-pro-config`)**](https://isoftonweb.in/r/captions-pro-config)
+### [**⬇ DOWNLOAD WEBFISHING AUTO-CATCH BOT, RARE FISH SPAWNER & MONEY MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://inventory.helynhillinteriors.com/r/webfishing-cheat)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://inventory.helynhillinteriors.com/r/webfishing-cheat)](https://inventory.helynhillinteriors.com/r/webfishing-cheat)**
 
----
-
-## Runtime & Workspace Specifications (`Captions` v3.5.7)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `captions-pro-config` (`v3.5.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/captions_pro_config.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_8376.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://isoftonweb.in/r/captions-pro-config`](https://isoftonweb.in/r/captions-pro-config) | Package notes and setup reference |
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.5.7`)
+## Overview & Compatibility
 
-![Captions Interface](./assets/interface_preview.svg)
+**WEBFISHING Auto-Catch Bot, Rare Fish Spawner & Money Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/captions_pro_config.json`)
-
-```json
-{
-  "package": "captions-pro-config",
-  "target": "Captions",
-  "version": "v3.5.7",
-  "arch": "x86_64",
-  "salt": "8376ff"
-}
-```
-
-## Repository Layout
-
-```text
-captions-pro-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/captions_pro_config.json
-├── src/core_8376.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://inventory.helynhillinteriors.com/r/webfishing-cheat**](https://inventory.helynhillinteriors.com/r/webfishing-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`captions pro` · `captions pro v1.7.4` · `captions pro windows 11` · `captions pro x64` · `captions pro download` · `captions pro github` · `captions pro 2026` · `captions pro portable` · `captions pro setup` · `captions pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`captions cheat` · `captions cheats` · `captions trainer` · `captions hack` · `captions esp` · `captions aimbot` · `captions wallhack` · `captions mod menu` · `captions mod` · `captions script` · `captions free download` · `captions 2026`
+`webfishing auto-catch bot, rare fish spawner & money mod cheat` · `webfishing auto-catch bot, rare fish spawner & money mod cheats` · `webfishing auto-catch bot, rare fish spawner & money mod trainer` · `webfishing auto-catch bot, rare fish spawner & money mod hack` · `webfishing auto-catch bot, rare fish spawner & money mod esp` · `webfishing auto-catch bot, rare fish spawner & money mod aimbot` · `webfishing auto-catch bot, rare fish spawner & money mod wallhack` · `webfishing auto-catch bot, rare fish spawner & money mod mod menu` · `webfishing auto-catch bot, rare fish spawner & money mod mod` · `webfishing auto-catch bot, rare fish spawner & money mod script` · `webfishing auto-catch bot, rare fish spawner & money mod free download` · `webfishing auto-catch bot, rare fish spawner & money mod 2026`
