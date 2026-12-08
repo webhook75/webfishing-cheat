@@ -2,7 +2,7 @@
 
 ![Captions](./assets/hero.svg)
 
-### [**⬇ Captions (v3.5.7) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Captions (v3.5.7) Standalone Distribution Notes (`https://isoftonweb.in/r/captions-pro-config`)**](https://isoftonweb.in/r/captions-pro-config)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `captions-pro-config` (`v3.5.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/captions_pro_config.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_8376.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://isoftonweb.in/r/captions-pro-config`](https://isoftonweb.in/r/captions-pro-config) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ captions-pro-config/
 ## Reference Tags & Search Index
 
 `captions pro` · `captions pro v1.7.4` · `captions pro windows 11` · `captions pro x64` · `captions pro download` · `captions pro github` · `captions pro 2026` · `captions pro portable` · `captions pro setup` · `captions pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`captions cheat` · `captions cheats` · `captions trainer` · `captions hack` · `captions esp` · `captions aimbot` · `captions wallhack` · `captions mod menu` · `captions mod` · `captions script` · `captions free download` · `captions 2026`
